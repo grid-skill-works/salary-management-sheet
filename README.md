@@ -10,3 +10,5 @@ An Excel sheet to manage employee salaries (sample data).
 ## Summary
 - Average, highest and lowest salary
 - Total payroll
+- 
+![Salary Sheet](PROJECT%201.png)
