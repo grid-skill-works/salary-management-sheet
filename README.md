@@ -1,2 +1,12 @@
-# salary-management-sheet
-Excel salary sheet with totals, payroll summary and salary status (sample data)
+# Salary Management Sheet
+
+An Excel sheet to manage employee salaries (sample data).
+
+## Columns
+- Basic Salary, Bonus, Allowance
+- Total Salary per employee
+- Salary Status (Good / Low)
+
+## Summary
+- Average, highest and lowest salary
+- Total payroll
